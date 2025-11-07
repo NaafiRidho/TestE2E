@@ -1,0 +1,215 @@
+{
+  "id": "3a7ea5b9-5976-4925-af28-0cb045905cb5",
+  "version": "2.0",
+  "name": "pengujian e2e",
+  "url": "https://front-end-acara-tan.vercel.app/admin/event",
+  "tests": [{
+    "id": "0e2d19e5-6f01-406f-826a-7cef7dbd7920",
+    "name": "logintest",
+    "commands": [{
+      "id": "60ba1a62-45c4-4690-9de5-a9c854db4742",
+      "comment": "",
+      "command": "open",
+      "target": "https://front-end-acara-tan.vercel.app/auth/login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "83b4b9c2-c49f-43a3-aa89-a76f38d8529b",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d3cb597d-ee87-451d-9a59-9e819e1169b3",
+      "comment": "",
+      "command": "click",
+      "target": "id=react-aria-:R1hkm:",
+      "targets": [
+        ["id=react-aria-:R1hkm:", "id"],
+        ["name=identifier", "name"],
+        ["css=#react-aria-\\3AR1hkm\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria-:R1hkm:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/section/div/div[2]/div/form/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "99a50e29-585d-4b72-8119-cb756dfea089",
+      "comment": "",
+      "command": "type",
+      "target": "id=react-aria-:R1hkm:",
+      "targets": [
+        ["id=react-aria-:R1hkm:", "id"],
+        ["name=identifier", "name"],
+        ["css=#react-aria-\\3AR1hkm\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria-:R1hkm:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/section/div/div[2]/div/form/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Ridho"
+    }, {
+      "id": "51b930da-3b4c-4ae7-9880-3e823b04689f",
+      "comment": "",
+      "command": "click",
+      "target": "id=react-aria-:R2hkm:",
+      "targets": [
+        ["id=react-aria-:R2hkm:", "id"],
+        ["name=password", "name"],
+        ["css=#react-aria-\\3AR2hkm\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria-:R2hkm:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/section/div/div[2]/div/form/div[2]/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5b9b3e8-1c55-4592-8358-ad299af00680",
+      "comment": "",
+      "command": "type",
+      "target": "id=react-aria-:R2hkm:",
+      "targets": [
+        ["id=react-aria-:R2hkm:", "id"],
+        ["name=password", "name"],
+        ["css=#react-aria-\\3AR2hkm\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria-:R2hkm:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/section/div/div[2]/div/form/div[2]/div/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/input", "xpath:position"]
+      ],
+      "value": "Handayani03"
+    }, {
+      "id": "089cb514-188a-4b88-98cb-15ae96f5f923",
+      "comment": "",
+      "command": "click",
+      "target": "css=.z-0",
+      "targets": [
+        ["css=.z-0", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/section/div/div[2]/div/form/button", "xpath:idRelative"],
+        ["xpath=//form/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Login')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9b9e2f6b-9a1a-4f3d-933a-b49cf98e8cf2",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4de23f82-5433-4b1b-9691-707249117aa6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.md\\3Ap-6 > div",
+      "targets": [
+        ["css=.md\\3Ap-6 > div", "css:finder"],
+        ["xpath=//div[@id='__next']/div/main/div/div", "xpath:idRelative"],
+        ["xpath=//main/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c37a78c-0a73-405c-a7d7-db20a52f07df",
+      "comment": "",
+      "command": "click",
+      "target": "css=.mb-16:nth-child(2) > .mb-2",
+      "targets": [
+        ["css=.mb-16:nth-child(2) > .mb-2", "css:finder"],
+        ["xpath=//div[@id='__next']/div/main/div/div/section/div", "xpath:idRelative"],
+        ["xpath=//section/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "53482bd3-971e-4279-92cc-97d108285ab1",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.mb-16:nth-child(2) .flex:nth-child(3) .line-clamp-1",
+      "targets": [
+        ["css=.mb-16:nth-child(2) .flex:nth-child(3) .line-clamp-1", "css:finder"],
+        ["xpath=//div[@id='__next']/div/main/div/div/section/div[2]/a[3]/div[2]/h2", "xpath:idRelative"],
+        ["xpath=//a[3]/div[2]/h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Berita Tech')]", "xpath:innerText"]
+      ],
+      "value": "Berita Tech"
+    }, {
+      "id": "08aa697f-b88d-426b-8b3f-e65978d0755d",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "6d3722bc-0d94-411a-859b-45b034418344",
+    "name": "filterEvent",
+    "commands": [{
+      "id": "232fa848-a262-4c7b-ac2d-2e756d603ae5",
+      "comment": "",
+      "command": "open",
+      "target": "https://front-end-acara-tan.vercel.app/admin/event?limit=8&page=1&search=",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5dff1408-306d-43ca-8300-07e84d588ba0",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x696",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e76db916-f10d-4e44-a515-53d2674677b2",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//input",
+      "targets": [
+        ["id=react-aria6624911975-:r3:", "id"],
+        ["css=#react-aria6624911975-\\3Ar3\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria6624911975-:r3:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/div[2]/section/div/div/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "731980cf-abb6-4ac1-a2fe-b5c3941d7e02",
+      "comment": "",
+      "command": "type",
+      "target": "xpath=//input",
+      "targets": [
+        ["id=react-aria6624911975-:r3:", "id"],
+        ["css=#react-aria6624911975-\\3Ar3\\3A", "css:finder"],
+        ["xpath=//input[@id='react-aria6624911975-:r3:']", "xpath:attributes"],
+        ["xpath=//div[@id='__next']/div/main/div/div[2]/section/div/div/div/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Bermain"
+    }, {
+      "id": "cc7a73b7-2819-49d2-889b-e487e9223349",
+      "comment": "",
+      "command": "verifyText",
+      "target": "xpath=//span[normalize-space()='Bermain Game Hingga Menjadi Developer']",
+      "targets": [
+        ["css=#react-aria7342038382-\\3Ar2s\\3A > span", "css:finder"],
+        ["xpath=//td[@id='react-aria7342038382-:r2s:']/span", "xpath:idRelative"],
+        ["xpath=//td[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Bermain Game Hingga Menjadi Developer')]", "xpath:innerText"]
+      ],
+      "value": "Bermain Game Hingga Menjadi Developer"
+    }, {
+      "id": "08322959-8660-4f48-87d6-6bf4bf867676",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "140b987d-c43a-4dcc-9a49-78c9658ad983",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0e2d19e5-6f01-406f-826a-7cef7dbd7920"]
+  }],
+  "urls": ["https://front-end-acara-tan.vercel.app/", "https://front-end-acara-tan.vercel.app/auth/login", "https://front-end-acara-tan.vercel.app/member/profile", "https://front-end-acara-tan.vercel.app/admin/event"],
+  "plugins": []
+}
